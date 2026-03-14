@@ -1,10 +1,10 @@
-# AI-Powered Optical Invisibility System
+# Go Invisible with Code
 
 A real-time computer vision application that makes a person appear invisible using AI segmentation, optical distortion effects (Predator-style), and a cinematic "Floating Object" feature.
 
 ## 🚀 Features
 
-- **AI Human Segmentation**: Real-time silhouette isolation using MediaPipe or DeepLabV3.
+- **Human Segmentation**: Real-time silhouette isolation using MediaPipe or DeepLabV3.
 - **Floating Object Effect**: Objects held by the invisible person remain visible, creating a classic movie-style "floating" illusion.
 - **Cinematic Polish**: Soft-feathered edges, refractive shimmer, and noise-based distortion for a premium look.
 - **Ultra-Smooth Transitions**: Professional 25-frame fade in/out when toggling the cloak.
